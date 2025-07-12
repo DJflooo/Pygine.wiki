@@ -4,7 +4,7 @@ The `obj` class is the fundamental building block for every interactive or visib
 
 ---
 
-## 3.2 `obj` Class Reference
+## `obj` Class Reference
 
 ### Constructor
 
