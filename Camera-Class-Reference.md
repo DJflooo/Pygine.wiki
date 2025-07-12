@@ -4,7 +4,7 @@ The `Camera` object in Pygine controls what is seen on the screen and how your 3
 
 ---
 
-## 3.3 `Camera` Class Reference
+## `Camera` Class Reference
 
 The primary camera you'll interact with is the globally available `main_camera` object.
 
