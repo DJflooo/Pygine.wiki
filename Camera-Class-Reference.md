@@ -51,3 +51,22 @@ def game_camera_update(active_cam, delta_time):
     active_cam.rotation.x = math.degrees(pitch_radians)
     active_cam.rotation.y = math.degrees(yaw_radians)
     active_cam.rotation.z = 0.0
+```
+
+---
+
+## `Scene Camera`
+
+This is the second camera you may use. It is made for you to freely move around and through objects.
+
+Just remember that the `Main Camera` and the `Scene Camera` share the same position and rotation, so if one moves, the other one does too.
+
+### Controls
+
+Here are the built-in controls :
+
+WASD = Move around.
+
+A/E = Go Up/Down.
+
+Arrow Keys/Left Click = Look Around.
