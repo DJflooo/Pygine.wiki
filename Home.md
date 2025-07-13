@@ -1,6 +1,6 @@
 # Welcome to Pygine!
 
-Welcome to the official documentation for **Pygine**v0.1, a simple and accessible 3D game engine built entirely with Python.
+Welcome to the official documentation for **Pygine** v0.1, a simple and accessible 3D game engine built entirely with Python.
 
 Pygine is designed to make 3D game development approachable for Python enthusiasts, leveraging `moderngl` and `glfw` for efficient rendering and window management. Whether you're new to game development or an experienced programmer looking for a lightweight Python-native engine, Pygine aims to provide a clear and flexible environment to bring your 3D ideas to life.
 
