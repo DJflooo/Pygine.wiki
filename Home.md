@@ -30,7 +30,7 @@ To begin creating games with Pygine, head over to our comprehensive **[Getting S
 * **[Pygine Globals and Functions](Pygine-Globals-and-Functions)**: A deeper dive into fundamental Pygine elements.
 * **[Collision System](Collision-System)**: Learn how to set up collision layers and use callbacks.
 * **[Obj Class Reference](Obj-Class-Reference)**: Understand Pygine's main class : the `obj` class.
-* ... (add more pages as you expand your tutorial)
+* **[Script Snippets](Script-Snippets)**: Find already written methods (like a character controller) to kickstart your project.
 
 ---
 
