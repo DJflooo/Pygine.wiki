@@ -74,11 +74,11 @@ I have many things I wanna add to Pygine. Here, you will find a simplified road 
 
 * Advanced Physics System:
 
- * Rigidbodies: Automatic handling of physical properties like mass, friction, and restitution for objects.
+  * Rigidbodies: Automatic handling of physical properties like mass, friction, and restitution for objects.
 
- * Forces & Torque: Ability to apply forces and rotational forces to objects.
+  * Forces & Torque: Ability to apply forces and rotational forces to objects.
 
- * Constraints: (e.g., hinges, fixed joints) for more complex physical setups.
+  * Constraints: (e.g., hinges, fixed joints) for more complex physical setups.
 
 * Collision Layers/Masks Refinement: More granular control over which layers collide with each other (beyond simple true/false).
 
@@ -96,17 +96,17 @@ I have many things I wanna add to Pygine. Here, you will find a simplified road 
 
 * Audio System:
 
- * Sound Effects: Playing one-shot sounds.
+  * Sound Effects: Playing one-shot sounds.
 
- * Background Music: Looping audio playback.
+  * Background Music: Looping audio playback.
 
- * Positional Audio: Sounds that emanate from specific points in 3D space.
+  * Positional Audio: Sounds that emanate from specific points in 3D space.
 
 * Basic Animation System:
 
- * Keyframe Animation: Support for animating object properties (position, rotation, scale) over time.
+  * Keyframe Animation: Support for animating object properties (position, rotation, scale) over time.
 
- * Skeletal Animation (not sure): If possible, support for animating character models with bones.
+  * Skeletal Animation (not sure): If possible, support for animating character models with bones.
 
 * Event System: A more robust way for objects to communicate with each other (e.g., when a player picks up an item, or an enemy takes damage).
 
