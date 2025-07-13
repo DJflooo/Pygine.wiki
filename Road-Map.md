@@ -40,13 +40,13 @@ I have many things I wanna add to Pygine. Here, you will find a simplified road 
 
 * Pygine-Custom Methods:
 
- * `Instantiate()`: A method for dynamically creating new objects from prefabs or existing objects during runtime.
+  * `Instantiate()`: A method for dynamically creating new objects from prefabs or existing objects during runtime.
 
- * `Destroy()`: A method to remove objects from the scene during runtime.
+  * `Destroy()`: A method to remove objects from the scene during runtime.
 
- * `Refresh()`: A method to update an object's internal state or rendering properties.
+  * `Refresh()`: A method to update an object's internal state or rendering properties.
 
- * Others (e.g., `FindObject`, `FindObjectsByTag` for scene querying).
+  * Others (e.g., `FindObject`, `FindObjectsByTag` for scene querying).
 
 * Multiple Lights Rendering Support: Allow for more than one light source in a scene (e.g., directional, point, spot lights).
 
